@@ -40139,6 +40139,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "TuFu7ZnLKAU",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261201",
+      "published_at": "2026-12-01T14:09:26Z",
+      "actual_at": "2026-12-01T13:43:43Z",
+      "duration_seconds": 837,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=TuFu7ZnLKAU",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Tuesday",
+      "time_slot": "Tuesday-Fajr",
+      "post_time": "2026-12-01T06:43:43",
+      "post_date": "2026-12-01",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Sahih Bukhari",
+      "hadith_chapter": "Description of Prayer",
+      "topic_tags": [
+        "prayer",
+        "prostration",
+        "supplications",
+        "hadith",
+        "islamic jurisprudence",
+        "prophet's sunnah",
+        "sitting between prostrations",
+        "mosque etiquette"
+      ],
+      "suggested_title": "The Prophet's Supplications During the Sitting Between Prostrations",
+      "catchy_title": "What to Say Between Prostrations in Prayer",
+      "summary": "Sh. Ali Mashhour provides a detailed explanation of the description of the Prophet Muhammad's prayer, specifically focusing on the sitting position between the two prostrations. He clarifies that contrary to common practice among many Muslims, this position is not meant to be silent. Rather, Sh. Ali Mashhour explains that the Prophet would recite specific supplications during this time, such as 'My Lord, forgive me' or the longer supplication 'O Allah, forgive me, have mercy on me, mend me, elevate me, guide me, grant me well-being, and provide for me.' He emphasizes that there is no pillar, station, or position in prayer where complete silence is prescribed, except during the optional sitting of rest (Jalsat al-Istiraha), which is performed by those who need it for physical reasons, such as the elderly or sick. Sh. Ali Mashhour further explains that this sitting of rest appears only in limited narrations from companions like Malik ibn al-Huwayrith, suggesting it was an occasional practice rather than a consistent one, as most senior companions did not narrate it.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -50826,5 +50869,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-01T06:10:31.274581+00:00"
+  "updated_at": "2026-12-02T00:22:12.382061+00:00"
 }
