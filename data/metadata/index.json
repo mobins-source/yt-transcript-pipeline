@@ -40225,6 +40225,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "sgETHzI_DiA",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261203",
+      "published_at": "2026-12-03T14:06:36Z",
+      "actual_at": "2026-12-03T13:43:56Z",
+      "duration_seconds": 831,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=sgETHzI_DiA",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Thursday",
+      "time_slot": "Thursday-Fajr",
+      "post_time": "2026-12-03T06:43:56",
+      "post_date": "2026-12-03",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "salah",
+        "prayer structure",
+        "sunnah of the prophet",
+        "proportionality",
+        "tashahhud",
+        "taslim",
+        "islamic prayer",
+        "prophetic tradition"
+      ],
+      "suggested_title": "The Proper Proportionality and Structure of Prayer According to the Sunnah",
+      "catchy_title": "Why Your Prayer Should Get Shorter, Not Longer",
+      "summary": "Sh. Ali Mashhour continues his detailed explanation of the Prophet Muhammad's (peace be upon him) prayer methodology, focusing on the proper proportionality and length of each component of salah. He emphasizes that the first two rak'ahs should be noticeably longer than the last two, with each part of the prayer (standing, ruku, sujud) maintaining cohesion and proportionality to one another. Sh. Ali Mashhour also discusses the proper timing and execution of the final tashahhud, the extensive dua made after the prayer, and the correct manner of making taslim (ending the prayer) with a full head turn to both sides.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -50912,5 +50955,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-03T05:36:10.969265+00:00"
+  "updated_at": "2026-12-03T17:31:35.161711+00:00"
 }
