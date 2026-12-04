@@ -40268,6 +40268,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "ByI-Fdtybcc",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261204",
+      "published_at": "2026-12-04T03:01:53Z",
+      "actual_at": "2026-12-04T02:45:27Z",
+      "duration_seconds": 828,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=ByI-Fdtybcc",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Isha",
+      "day_of_week": "Thursday",
+      "time_slot": "Thursday-Isha",
+      "post_time": "2026-12-03T19:45:27",
+      "post_date": "2026-12-03",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Riyadul Saliheen",
+      "hadith_chapter": "Chapter on Modesty and Its Virtue",
+      "topic_tags": [
+        "modesty",
+        "faith",
+        "hadith",
+        "al-haya",
+        "branches of faith",
+        "islamic character",
+        "Abu Hurairah",
+        "al-Nawawi"
+      ],
+      "suggested_title": "Understanding Modesty as a Branch of Faith: Riyadul Saliheen Commentary",
+      "catchy_title": "What Are the 70 Branches of Faith?",
+      "summary": "Sh. Ali Mashhour delivers a lecture from Riyadul Saliheen (Gardens of the Righteous) by Imam al-Nawawi, focusing on the chapter about modesty (al-haya) and its virtue. He explains how modesty is one of the branches of faith, referencing the hadith from Abu Hurairah that faith has between 60-70 branches, with the highest being the testimony of faith (La ilaha illallah) and the lowest being removing harm from the path. Sh. Ali Mashhour emphasizes that faith encompasses belief in the heart, speech of the tongue, and righteous actions, illustrating how the Prophet demonstrated all three categories: declaration of faith (saying), removing harm (action), and modesty (heart belief).",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -50955,5 +50998,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-03T17:31:35.161711+00:00"
+  "updated_at": "2026-12-04T06:21:43.251550+00:00"
 }
