@@ -40430,6 +40430,49 @@
       "has_clean_txt": false
     },
     {
+      "video_id": "Zo3s3WvinY0",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261205",
+      "published_at": "2026-12-05T13:59:05Z",
+      "actual_at": "2026-12-05T13:43:57Z",
+      "duration_seconds": 683,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=Zo3s3WvinY0",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Saturday",
+      "time_slot": "Saturday-Fajr",
+      "post_time": "2026-12-05T06:43:57",
+      "post_date": "2026-12-05",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Other",
+      "hadith_chapter": null,
+      "topic_tags": [
+        "pillars of salah",
+        "standing in prayer",
+        "conditions of prayer",
+        "prayer of the ill",
+        "hadith",
+        "prophet's example",
+        "islamic jurisprudence",
+        "prayer modifications"
+      ],
+      "suggested_title": "The Second Pillar of Prayer: Standing in Salah and Prayers for the Ill",
+      "catchy_title": "Why Standing Matters in Your Prayer",
+      "summary": "Sh. Ali Mashhour continues his teaching on the pillars of prayer (salah), focusing on explaining the foundational concepts that distinguish pillars, conditions, and obligations in Islamic prayer. He establishes that there are nine conditions, 14 pillars, and eight obligations in salah, using an analogy of baking a cake to illustrate how these essential elements are necessary for a valid prayer. Sh. Ali Mashhour then discusses the second pillar of salah: standing during prayer. He emphasizes that all commands in the Quran and Sunnah are based on the ability of the person performing them, citing the famous hadith of Imran Hussein where the Prophet allowed modified positions for prayer when standing was not possible due to illness, specifically providing the example of someone suffering from hemorrhoids who was permitted to pray sitting or on their side.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51117,5 +51160,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-05T09:47:26.769710+00:00"
+  "updated_at": "2026-12-05T14:43:05.505272+00:00"
 }
