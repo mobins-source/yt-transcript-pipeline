@@ -35468,13 +35468,38 @@
       "title": "Muslim Community Center Of Tucson",
       "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
       "actual_at": "2026-12-04T20:01:46Z",
-      "duration_seconds": 2867,
+      "duration_seconds": 2871,
       "url": "https://www.youtube.com/watch?v=ufikQiJw4Yc",
       "playlist_id": "",
       "playlist_title": "",
-      "has_transcript": false,
-      "has_clean_srt": false,
-      "has_clean_txt": false
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Zuhr",
+      "day_of_week": "Friday",
+      "time_slot": "Jumaa Khutba",
+      "post_time": "2026-12-04T13:01:46",
+      "post_date": "2026-12-04",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "General",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "unity",
+        "Islamic identity",
+        "substance over names",
+        "avoiding division",
+        "following truth",
+        "community",
+        "character",
+        "deeds"
+      ],
+      "suggested_title": "Unity Through Substance, Not Names: Following the Straight Path",
+      "catchy_title": "What Changed in One Minute?",
+      "summary": "Sh. Ali Mashhour delivers a comprehensive khutbah addressing the importance of unity and substance over names and labels in Islam. He emphasizes the Quranic verse about holding together to God's rope and not dividing, warning against following the mistakes of previous nations. Sh. Ali Mashhour uses "
     },
     {
       "video_id": "PZgOnVa0ZG4",
@@ -35525,7 +35550,20 @@
       "has_transcript": false,
       "has_clean_srt": false,
       "has_clean_txt": false
+    },
+    {
+      "video_id": "V8eTLeCbkuI",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "actual_at": "2026-12-05T02:46:34Z",
+      "duration_seconds": 1944,
+      "url": "https://www.youtube.com/watch?v=V8eTLeCbkuI",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
     }
   ],
-  "updated_at": "2026-12-04T22:46:19.308566+00:00"
+  "updated_at": "2026-12-05T09:47:25.982970+00:00"
 }
