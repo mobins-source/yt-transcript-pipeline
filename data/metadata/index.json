@@ -40418,16 +40418,42 @@
       "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
       "channel_name": "Muslim Comminity Center of Tucson",
       "upload_date": "20261205",
-      "published_at": "2026-12-05T03:18:59Z",
+      "published_at": "2026-12-05T15:22:42Z",
       "actual_at": "2026-12-05T02:46:34Z",
-      "duration_seconds": 1944,
+      "duration_seconds": 1947,
       "view_count": null,
       "url": "https://www.youtube.com/watch?v=V8eTLeCbkuI",
       "playlist_id": "",
       "playlist_title": "",
-      "has_transcript": false,
-      "has_clean_srt": false,
-      "has_clean_txt": false
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Isha",
+      "day_of_week": "Friday",
+      "time_slot": "Friday-Isha",
+      "post_time": "2026-12-04T19:46:34",
+      "post_date": "2026-12-04",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "General",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "salah preparation",
+        "wudu",
+        "ghusl",
+        "tayammum",
+        "najasa",
+        "prayer purity",
+        "islamic education",
+        "youth learning"
+      ],
+      "suggested_title": "Islamic Prayer Preparation: Purity, Clothing, and Direction - Youth Islamic Education",
+      "catchy_title": "What Makes Prayer Valid? The Three Cleanliness Rules",
+      "summary": "Sh. Ali Mashhour conducts an interactive Islamic education session with children on the fundamentals of ritual purity and prayer preparation. He reviews what to wear during salah (prayer clothes for boys covering navel to knees and both shoulders; girls covering everything except hands and face), the direction of prayer (qibla at 32° from north in Tucson), and the methods of purification: wudu (ablution), ghusl (full bathing), and tayammum (dry ablution using dust). Sh. Ali Mashhour emphasizes that knowledge retained through consistent practice—such as performing ghusl correctly every time one showers—becomes permanent. He then discusses the three essential cleanliness requirements before prayer: the place of prayer, clothing, and body must all be free from najasa (filth). Sh. Ali Mashhour defines najasa as specific types of impurities including human waste, blood and saliva from animals that are haram to eat, distinguishing this from ordinary dirt or mud. He provides practical examples and exceptions, such as cats being permissible despite technically being haram to eat, and clarifies that dog saliva is specifically considered najasa.",
+      "srt_status": "pending"
     },
     {
       "video_id": "Zo3s3WvinY0",
@@ -51160,5 +51186,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-05T14:43:05.505272+00:00"
+  "updated_at": "2026-12-05T22:29:54.761647+00:00"
 }

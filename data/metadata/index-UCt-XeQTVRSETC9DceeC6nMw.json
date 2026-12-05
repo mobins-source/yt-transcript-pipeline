@@ -35556,13 +35556,38 @@
       "title": "Muslim Community Center Of Tucson",
       "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
       "actual_at": "2026-12-05T02:46:34Z",
-      "duration_seconds": 1944,
+      "duration_seconds": 1947,
       "url": "https://www.youtube.com/watch?v=V8eTLeCbkuI",
       "playlist_id": "",
       "playlist_title": "",
-      "has_transcript": false,
-      "has_clean_srt": false,
-      "has_clean_txt": false
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Isha",
+      "day_of_week": "Friday",
+      "time_slot": "Friday-Isha",
+      "post_time": "2026-12-04T19:46:34",
+      "post_date": "2026-12-04",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "General",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "salah preparation",
+        "wudu",
+        "ghusl",
+        "tayammum",
+        "najasa",
+        "prayer purity",
+        "islamic education",
+        "youth learning"
+      ],
+      "suggested_title": "Islamic Prayer Preparation: Purity, Clothing, and Direction - Youth Islamic Education",
+      "catchy_title": "What Makes Prayer Valid? The Three Cleanliness Rules",
+      "summary": "Sh. Ali Mashhour conducts an interactive Islamic education session with children on the fundamentals of ritual purity and prayer preparation. He reviews what to wear during salah (prayer clothes for boys covering navel to knees and both shoulders; girls covering everything except hands and face), th"
     },
     {
       "video_id": "Zo3s3WvinY0",
@@ -35603,5 +35628,5 @@
       "summary": "Sh. Ali Mashhour continues his teaching on the pillars of prayer (salah), focusing on explaining the foundational concepts that distinguish pillars, conditions, and obligations in Islamic prayer. He establishes that there are nine conditions, 14 pillars, and eight obligations in salah, using an anal"
     }
   ],
-  "updated_at": "2026-12-05T14:43:04.720798+00:00"
+  "updated_at": "2026-12-05T22:29:53.982651+00:00"
 }
