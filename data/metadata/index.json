@@ -40669,6 +40669,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "H4F76-buTGU",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261208",
+      "published_at": "2026-12-08T13:58:21Z",
+      "actual_at": "2026-12-08T13:45:10Z",
+      "duration_seconds": 574,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=H4F76-buTGU",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Tuesday",
+      "time_slot": "Tuesday-Fajr",
+      "post_time": "2026-12-08T06:45:10",
+      "post_date": "2026-12-08",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Al-Wajeez",
+      "hadith_chapter": "Chapter on the Pillars of Prayer (Arkaan al-Salah)",
+      "topic_tags": [
+        "prayer pillars",
+        "ruku",
+        "stillness",
+        "tuma'ninah",
+        "prayer validity",
+        "hadith",
+        "worship",
+        "islamic jurisprudence"
+      ],
+      "suggested_title": "The Pillars of Prayer: Understanding Stillness Between Positions",
+      "catchy_title": "Why Your Prayer Might Not Count",
+      "summary": "Sh. Ali Mashhour continues his lesson on the pillars of prayer from Al-Wajeez, focusing on the fourth through seventh pillars: bowing (ruku), stillness in bowing, rising from bowing, and stillness after rising. Sh. Ali Mashhour emphasizes that Islamic scholars consider stillness (tuma'ninah) in each position as a separate pillar of prayer. He clarifies that stillness means the complete cessation of body movement between different positions of prayer, not merely any movement. Sh. Ali Mashhour highlights a critical common mistake where worshippers fail to pause completely between positions, maintaining continuous motion throughout prayer, which invalidates the prayer entirely. He references the hadith of the man taught by the Prophet, who was commanded to repeat his prayer multiple times because he lacked proper stillness, demonstrating the Prophet's teaching methodology and the severe consequences of this error.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51356,5 +51399,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-08T04:39:21.658763+00:00"
+  "updated_at": "2026-12-08T17:11:30.409358+00:00"
 }
