@@ -40712,6 +40712,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "H56Dswif2hw",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261209",
+      "published_at": "2026-12-09T13:51:54Z",
+      "actual_at": "2026-12-09T13:40:59Z",
+      "duration_seconds": 407,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=H56Dswif2hw",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Wednesday",
+      "time_slot": "Wednesday-Fajr",
+      "post_time": "2026-12-09T06:40:59",
+      "post_date": "2026-12-09",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Al-Wajeez",
+      "hadith_chapter": "Pillars of Prayer (sixth through ninth pillars)",
+      "topic_tags": [
+        "prayer pillars",
+        "prostration",
+        "standing upright",
+        "composure",
+        "hadith",
+        "salah",
+        "Islamic jurisprudence",
+        "prophet muhammad"
+      ],
+      "suggested_title": "The Pillars of Prayer: Standing, Bowing, Prostration, and Composure in Al-Wajiz",
+      "catchy_title": "What Makes Prayer Valid?",
+      "summary": "Sh. Ali Mashhour continues his lesson on the pillars of prayer from the book Al-Wajiz, focusing on the sixth through ninth pillars: standing upright after bowing, composure during standing, prostration, and composure during prostration. He presents hadith evidence from Abu Mas'ud al-Ansari and other narrations demonstrating that the Prophet emphasized maintaining proper posture and stillness in each position of prayer. Sh. Ali Mashhour also discusses the seven bones on which one must prostrate, citing hadith from Ibn Abbas that specifies the forehead, nose, hands, knees, and toes must all touch the ground, with particular emphasis that the nose and forehead must both make contact with the earth.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51399,5 +51442,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-09T01:28:18.189567+00:00"
+  "updated_at": "2026-12-09T19:27:07.633168+00:00"
 }
