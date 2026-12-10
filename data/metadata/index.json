@@ -40755,6 +40755,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "5B_9134rIBs",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261210",
+      "published_at": "2026-12-10T02:58:59Z",
+      "actual_at": "2026-12-10T02:43:42Z",
+      "duration_seconds": 630,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=5B_9134rIBs",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Isha",
+      "day_of_week": "Wednesday",
+      "time_slot": "Wednesday-Isha",
+      "post_time": "2026-12-09T19:43:42",
+      "post_date": "2026-12-09",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Riyadul Saliheen",
+      "hadith_chapter": "Book of Etiquettes and Decorum - Chapter on Keeping Secrets",
+      "topic_tags": [
+        "keeping secrets",
+        "fatima",
+        "prophet muhammad",
+        "etiquette",
+        "paradise",
+        "confidentiality",
+        "jibril",
+        "hadith"
+      ],
+      "suggested_title": "The Etiquette of Keeping Secrets: Fatima's Covenant with the Prophet",
+      "catchy_title": "What the Prophet whispered to Fatima",
+      "summary": "Sh. Ali Mashhour discusses a hadith from Riyadh al-Saliheen regarding the chapter on keeping secrets and maintaining confidentiality. The narration, transmitted by Aisha, describes an incident near the end of the Prophet's life when he whispered two secrets to his daughter Fatima. In the first whisper, he informed her that Jibril reviewed the Quran with him twice that year instead of once, indicating his death was imminent. In the second whisper, he gave her glad tidings that she would be the foremost woman of Paradise. Sh. Ali Mashhour emphasizes that Fatima understood these were secrets to be kept solely by the Prophet's gesture of whispering, without him explicitly saying so, and she refused to divulge them even when asked by Aisha until after his death.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51442,5 +51485,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-09T19:27:07.633168+00:00"
+  "updated_at": "2026-12-10T05:58:56.892185+00:00"
 }
