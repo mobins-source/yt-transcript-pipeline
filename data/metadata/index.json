@@ -40798,6 +40798,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "uLeS--6wthQ",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261210",
+      "published_at": "2026-12-10T14:07:25Z",
+      "actual_at": "2026-12-10T13:44:15Z",
+      "duration_seconds": 637,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=uLeS--6wthQ",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Thursday",
+      "time_slot": "Thursday-Fajr",
+      "post_time": "2026-12-10T06:44:15",
+      "post_date": "2026-12-10",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Al-Wajeez",
+      "hadith_chapter": "Book of Salah (Prayer) - Pillars of Prayer",
+      "topic_tags": [
+        "salah pillars",
+        "sitting in prayer",
+        "al-iq'a",
+        "tashahhud",
+        "sunnah positions",
+        "prayer posture",
+        "islamic jurisprudence",
+        "al-iftirash"
+      ],
+      "suggested_title": "The Pillars of Salah: Sitting Between the Two Prostrations and Acceptable Postures",
+      "catchy_title": "What Makes Sitting Valid in Prayer?",
+      "summary": "Sh. Ali Mashhour continues his detailed explanation of the pillars of salah from Al-Wajeez, focusing on the 10th and 11th pillars: sitting between the two prostrations and remaining still during this sitting. Sh. Ali Mashhour explains that while the Prophet Muhammad (peace be upon him) typically sat in a specific manner called al-iftirash (with the left foot laid down and right foot propped up) or on the balls of his feet, any posture that linguistically constitutes sitting is acceptable and fulfills this pillar. However, Sh. Ali Mashhour emphasizes that one specific sitting position called al-iq'a is prohibited—this involves sitting directly on the ground with knees raised to the chest and hands placed between the legs. Sh. Ali Mashhour clarifies the distinction between what is valid (permissible) in salah and what is Sunnah, noting that all Sunnah positions are valid, but not all valid positions are necessarily Sunnah.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51485,5 +51528,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-10T05:58:56.892185+00:00"
+  "updated_at": "2026-12-10T21:21:26.533631+00:00"
 }
