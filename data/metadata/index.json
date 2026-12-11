@@ -40841,6 +40841,65 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "unNf9TbXZig",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261211",
+      "published_at": "2026-12-11T20:42:01Z",
+      "actual_at": "2026-12-11T20:02:20Z",
+      "duration_seconds": 2380,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=unNf9TbXZig",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
+    },
+    {
+      "video_id": "LDrd96YEMaM",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261211",
+      "published_at": "2026-12-11T14:53:26Z",
+      "actual_at": "2026-12-11T13:42:29Z",
+      "duration_seconds": 771,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=LDrd96YEMaM",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Friday",
+      "time_slot": "Friday-Fajr",
+      "post_time": "2026-12-11T06:42:29",
+      "post_date": "2026-12-11",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Sunan al-Nasai",
+      "hadith_chapter": "Chapters on the Pillars of Prayer",
+      "topic_tags": [
+        "tashahhud",
+        "pillars of salah",
+        "obligations in prayer",
+        "ibn masud hadith",
+        "prayer fundamentals",
+        "islamic jurisprudence",
+        "salah structure"
+      ],
+      "suggested_title": "The 12th Pillar of Salah: Understanding the Final Tashahhud and the Difference Between Pillars and Obligations",
+      "catchy_title": "Why the Final Tashahhud Cannot Be Forgotten",
+      "summary": "Sh. Ali Mashhour discusses the 12th pillar of Salah, which is the final Tashahhud (testimony of faith recited during prayer). He explains the critical distinction between pillars (Arkan) and obligations (Wajibat) in Islamic prayer: pillars cannot be omitted under any circumstances, while obligations, if forgotten, can be rectified through Sujud al-Sahw (prostration of forgetfulness). Sh. Ali Mashhour uses a hadith from Ibn Mas'ud to illustrate how the Prophet Muhammad corrected the companions' understanding of the Tashahhud, teaching them not to say \"As-salamu ala Allah\" (peace be upon Allah) but instead the proper formulation beginning with \"At-tahiyyatu lillahi\" (all greetings belong to Allah). He emphasizes that in prayers with two Tashahhud recitations (Dhuhr, Asr, Maghrib, Isha), only the final one is a pillar, while the first is merely an obligation.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51528,5 +51587,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-11T07:49:19.501851+00:00"
+  "updated_at": "2026-12-11T22:25:10.531253+00:00"
 }
