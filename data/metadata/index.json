@@ -40938,9 +40938,35 @@
       "url": "https://www.youtube.com/watch?v=rTHU5H7QtDA",
       "playlist_id": "",
       "playlist_title": "",
-      "has_transcript": false,
-      "has_clean_srt": false,
-      "has_clean_txt": false
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Isha",
+      "day_of_week": "Friday",
+      "time_slot": "Friday-Isha",
+      "post_time": "2026-12-11T19:42:37",
+      "post_date": "2026-12-11",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "General",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "maturity",
+        "discipline",
+        "youth education",
+        "islamic conduct",
+        "najasa",
+        "purity in islam",
+        "islamic jurisprudence",
+        "character development"
+      ],
+      "suggested_title": "Understanding Maturity: Knowing When Playtime Ends and the Islamic Concept of Najasa",
+      "catchy_title": "When Does Playtime End?",
+      "summary": "Sh. Ali Mashhour delivers a lesson to young students at the Muslim Community Center of Tucson, focusing on the distinction between maturity and immaturity. He explains that the defining characteristic of becoming a man or young woman is knowing when playtime ends and serious time begins—understanding the appropriate context for different activities like prayer, school, work, and leisure. Sh. Ali Mashhour emphasizes that this maturity is not determined by age but by discipline and the ability to compartmentalize one's time appropriately. He illustrates this concept through examples, noting that true enjoyment comes from contrast and restraint, using the analogy of water tasting better when one is thirsty and food tasting better during Ramadan fasting. The lesson concludes with a detailed discussion of najasa (filth in Islamic jurisprudence), covering which animal products are considered pure or impure based on whether blood flows through them, including leather, bones, horns, hair, and other animal-derived materials.",
+      "srt_status": "pending"
     },
     {
       "video_id": "KYFxbbUxJqg",
@@ -40983,6 +41009,49 @@
       "suggested_title": "The Tashahhud: The Final Pillar of Prayer - Authentic Narration and Significance",
       "catchy_title": "What Makes the Tashahhud the Perfect Testimony?",
       "summary": "Sh. Ali Mashhour discusses the 12th and final pillar of Islamic prayer, focusing on the Tashahhud (the testification recited while sitting during prayer). He explains the most authentic narration of the Tashahhud as reported by Abdullah ibn Masud, who learned it directly from Prophet Muhammad (peace be upon him). Sh. Ali Mashhour emphasizes that the Prophet taught ibn Masud the exact wording and meaning of the Tashahhud with the same precision he would use to teach a chapter of the Quran, highlighting the Prophet's care in transmitting this essential prayer component. The hadith is found in both Sahih Bukhari and Sahih Muslim, and this particular wording has become the most widely memorized version among Muslims.",
+      "srt_status": "pending"
+    },
+    {
+      "video_id": "i-GcG3EI7K4",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261213",
+      "published_at": "2026-12-13T03:03:06Z",
+      "actual_at": "2026-12-13T02:43:39Z",
+      "duration_seconds": 568,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=i-GcG3EI7K4",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Isha",
+      "day_of_week": "Saturday",
+      "time_slot": "Saturday-Isha",
+      "post_time": "2026-12-12T19:43:39",
+      "post_date": "2026-12-12",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Sahih Bukhari",
+      "hadith_chapter": "Chapter on the Etiquette of Keeping Secrets",
+      "topic_tags": [
+        "secrets",
+        "adab",
+        "character",
+        "abu bakr",
+        "hafsah",
+        "prophet muhammad",
+        "trust",
+        "discretion"
+      ],
+      "suggested_title": "Keeping Secrets: The Story of Hafsah and Abu Bakr as-Siddiq from Riyadul Saliheen",
+      "catchy_title": "Why Abu Bakr Stayed Silent",
+      "summary": "Sh. Ali Mashhour continues his teaching from Riyadul Saliheen, focusing on the chapter regarding the etiquette of keeping secrets. He presents the classical hadith from Sahih Bukhari about how 'Umar ibn al-Khattab sought husbands for his daughter Hafsah after her first husband's death. Sh. Ali Mashhour explains how when 'Umar offered Hafsah to 'Uthman ibn 'Affan, 'Uthman declined, and then when 'Umar offered her to Abu Bakr as-Siddiq, Abu Bakr remained silent. Sh. Ali Mashhour emphasizes that Abu Bakr's silence was deliberate—he had learned from the Prophet that he was considering marrying Hafsah, and Abu Bakr refused to reveal this secret despite the awkwardness it created with 'Umar. The lecture highlights the Islamic principle that protecting confidences is paramount, even when it creates misunderstandings, and that one must be careful not to disclose information that someone would reasonably not want revealed.",
       "srt_status": "pending"
     },
     {
@@ -51673,5 +51742,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-12T21:02:23.257353+00:00"
+  "updated_at": "2026-12-13T06:07:01.079478+00:00"
 }
