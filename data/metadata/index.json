@@ -41055,6 +41055,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "RySsOXK2pzo",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261213",
+      "published_at": "2026-12-13T13:57:47Z",
+      "actual_at": "2026-12-13T13:44:07Z",
+      "duration_seconds": 571,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=RySsOXK2pzo",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Sunday",
+      "time_slot": "Sunday-Fajr",
+      "post_time": "2026-12-13T06:44:07",
+      "post_date": "2026-12-13",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Sahih Bukhari",
+      "hadith_chapter": "On the Tashahhud and Salat Al-Ibrahimiyyah in Prayer",
+      "topic_tags": [
+        "salah pillars",
+        "tashahhud",
+        "salat al-ibrahimiyyah",
+        "prayer structure",
+        "hadith authenticity",
+        "islamic jurisprudence",
+        "prophet muhammad",
+        "worship"
+      ],
+      "suggested_title": "The 12th and 13th Pillars of Salah: At-Tashahhud and As-Salat Al-Ibrahimiyyah",
+      "catchy_title": "Why Your Exact Wording in Salah Matters",
+      "summary": "Sh. Ali Mashhour continues his discussion on the pillars of Salah, specifically focusing on the 12th and 13th pillars: At-Tashahhud and As-Salat Al-Ibrahimiyyah. He explains that the final Tashahhud is mandatory in every prayer, referencing the narration of Abdullah ibn Mas'ud and noting that different wordings existed during the Prophet's lifetime and after. Sh. Ali Mashhour then details the 13th pillar, which is reciting Salat Al-Ibrahimiyyah after the final Tashahhud, providing various authentic wordings and emphasizing that one must memorize and consistently use the exact wording from authentic hadith collections. He recommends using accessible references like Fortress of the Muslim (Hisn Al-Muslim) rather than obscure hadith compilations, and stresses that precision in wording is essential as the specific phrasing constitutes part of the pillar itself.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51742,5 +51785,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-13T06:07:01.079478+00:00"
+  "updated_at": "2026-12-13T20:22:12.697700+00:00"
 }
