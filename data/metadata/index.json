@@ -41141,6 +41141,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "rOg71qHchCQ",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261215",
+      "published_at": "2026-12-15T18:49:10Z",
+      "actual_at": "2026-12-15T13:44:50Z",
+      "duration_seconds": 805,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=rOg71qHchCQ",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Tuesday",
+      "time_slot": "Tuesday-Fajr",
+      "post_time": "2026-12-15T06:44:50",
+      "post_date": "2026-12-15",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Sahih Bukhari",
+      "hadith_chapter": "Book of Prayer (Salah)",
+      "topic_tags": [
+        "salah",
+        "obligations of prayer",
+        "takbeer",
+        "hadith",
+        "prayer mechanics",
+        "islamic jurisprudence",
+        "fiqh",
+        "prophetic practice"
+      ],
+      "suggested_title": "The Obligations of Prayer: Understanding Takbirat al-Intiqal and Related Rulings",
+      "catchy_title": "What Makes Prayer Valid When You Forget?",
+      "summary": "Sh. Ali Mashhour continues his teaching on the book of Salah by introducing the obligations of prayer (wajibat as-salah) after completing the 14 pillars. He explains the crucial distinction between pillars and obligations: pillars cannot be missed even accidentally or due to forgetfulness, and missing one requires redoing the entire raka or prayer, whereas missing an obligation due to forgetfulness or mistake does not require repetition. Sh. Ali Mashhour illustrates this with examples involving the tashahhud positions in Maghrib prayer. He then introduces the first obligation of prayer: Takbirat al-Intiqal (the transitional takbeer between prayer positions), along with Sami'Allahu liman hamidah and Rabbana lakal hamd, citing evidence from hadith in Sahih Bukhari and Sunan Abu Dawud to show how the Prophet Muhammad performed these takbeers and taught others to pray similarly.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51828,5 +51871,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-15T12:14:44.277784+00:00"
+  "updated_at": "2026-12-16T01:33:35.411599+00:00"
 }
