@@ -41188,17 +41188,42 @@
       "title": "Muslim Community Center Of Tucson",
       "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
       "channel_name": "Muslim Comminity Center of Tucson",
-      "upload_date": "20261218",
-      "published_at": "2026-12-18T20:34:12Z",
+      "upload_date": "20261219",
+      "published_at": "2026-12-19T08:57:57Z",
       "actual_at": "2026-12-18T19:59:32Z",
-      "duration_seconds": 2079,
+      "duration_seconds": 2084,
       "view_count": null,
       "url": "https://www.youtube.com/watch?v=zqLBfaTDXz4",
       "playlist_id": "",
       "playlist_title": "",
-      "has_transcript": false,
-      "has_clean_srt": false,
-      "has_clean_txt": false
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Zuhr",
+      "day_of_week": "Friday",
+      "time_slot": "Jumaa Khutba",
+      "post_time": "2026-12-18T12:59:32",
+      "post_date": "2026-12-18",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "General",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "Islamic principles",
+        "reward and deeds",
+        "mercy",
+        "divine justice",
+        "Quranic wisdom",
+        "Friday sermon",
+        "Islamic ethics"
+      ],
+      "suggested_title": "The Principle of Reciprocal Justice: Reward According to Deeds",
+      "catchy_title": "What you give returns to you",
+      "summary": "Sh. Ali Mashhour delivers a Friday sermon at the Muslim Community Center of Tucson focusing on the Islamic principle that \"reward is of the same type as the deed\" (Al-Jaza' min Jins al-Amal). He emphasizes that Allah treats His servants according to how they treat others, citing Quranic verses and prophetic traditions to illustrate this fundamental law of divine justice. Sh. Ali Mashhour explains that this principle applies to both worldly and spiritual matters, encouraging believers to perform good deeds knowing that kindness, mercy, and assistance to others will be rewarded accordingly. He provides practical examples such as relieving others' hardships, concealing Muslims' faults, and showing mercy, stating that these actions will result in similar blessings from Allah in return.",
+      "srt_status": "pending"
     },
     {
       "video_id": "qNcysVwyNGY",
@@ -51922,5 +51947,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-19T06:58:55.430828+00:00"
+  "updated_at": "2026-12-19T11:00:27.707098+00:00"
 }
