@@ -41184,6 +41184,57 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "zqLBfaTDXz4",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261218",
+      "published_at": "2026-12-18T20:34:12Z",
+      "actual_at": "2026-12-18T19:59:32Z",
+      "duration_seconds": 2079,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=zqLBfaTDXz4",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
+    },
+    {
+      "video_id": "qNcysVwyNGY",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261218",
+      "published_at": "2026-12-18T19:50:04Z",
+      "actual_at": "2026-12-18T19:45:30Z",
+      "duration_seconds": 67,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=qNcysVwyNGY",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
+    },
+    {
+      "video_id": "Xs5lCeVlFwY",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261218",
+      "published_at": "2026-12-18T19:49:43Z",
+      "actual_at": "2026-12-18T19:44:12Z",
+      "duration_seconds": 67,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=Xs5lCeVlFwY",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -51871,5 +51922,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-18T11:37:20.361134+00:00"
+  "updated_at": "2026-12-19T06:58:55.430828+00:00"
 }
