@@ -36294,7 +36294,33 @@
       "has_transcript": false,
       "has_clean_srt": false,
       "has_clean_txt": false
+    },
+    {
+      "video_id": "GC_osbjvjlw",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "actual_at": "2026-12-25T19:58:39Z",
+      "duration_seconds": 2141,
+      "url": "https://www.youtube.com/watch?v=GC_osbjvjlw",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
+    },
+    {
+      "video_id": "bQx9ynVXsXo",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "actual_at": "2026-12-25T19:53:00Z",
+      "duration_seconds": 41,
+      "url": "https://www.youtube.com/watch?v=bQx9ynVXsXo",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": false,
+      "has_clean_srt": false,
+      "has_clean_txt": false
     }
   ],
-  "updated_at": "2026-12-25T12:37:13.545892+00:00"
+  "updated_at": "2026-12-25T20:55:50.464391+00:00"
 }
