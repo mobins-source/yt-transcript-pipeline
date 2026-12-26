@@ -41264,17 +41264,43 @@
       "title": "Muslim Community Center Of Tucson",
       "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
       "channel_name": "Muslim Comminity Center of Tucson",
-      "upload_date": "20261225",
-      "published_at": "2026-12-25T20:34:20Z",
+      "upload_date": "20261226",
+      "published_at": "2026-12-26T08:36:31Z",
       "actual_at": "2026-12-25T19:58:39Z",
-      "duration_seconds": 2141,
+      "duration_seconds": 2147,
       "view_count": null,
       "url": "https://www.youtube.com/watch?v=GC_osbjvjlw",
       "playlist_id": "",
       "playlist_title": "",
-      "has_transcript": false,
-      "has_clean_srt": false,
-      "has_clean_txt": false
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Zuhr",
+      "day_of_week": "Friday",
+      "time_slot": "Jumaa Khutba",
+      "post_time": "2026-12-25T12:58:39",
+      "post_date": "2026-12-25",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Quran",
+      "hadith_book": null,
+      "hadith_chapter": null,
+      "topic_tags": [
+        "islamic identity",
+        "tawheed",
+        "interfaith relations",
+        "coexistence",
+        "prophets and messengers",
+        "muslim ummah",
+        "quran",
+        "justice and mercy"
+      ],
+      "suggested_title": "Islamic Identity and Interfaith Respect: A Friday Sermon on Coexistence",
+      "catchy_title": "Guardians of Truth: Islam's Message of Justice and Mercy",
+      "summary": "In this Friday sermon delivered on Christmas Day, Sh. Ali Mashhour addresses Muslim identity and coexistence during a day when many non-Muslims celebrate the birth of Prophet Jesus. Sh. Ali Mashhour emphasizes that Muslims belong to the noble lineage of all prophets and messengers from Adam to Muhammad, who all conveyed the same message of monotheism (tawheed). He reminds the congregation that they are part of the best nation Allah has brought forth to mankind. Sh. Ali Mashhour then elaborates on how the mercy and goodness of Islam should manifest today through coexistence with respect for differences, while maintaining one's faith and beliefs without compromising Islamic principles.",
+      "srt_status": "pending"
     },
     {
       "video_id": "bQx9ynVXsXo",
@@ -51981,5 +52007,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-26T07:49:25.965800+00:00"
+  "updated_at": "2026-12-26T11:56:31.317285+00:00"
 }
