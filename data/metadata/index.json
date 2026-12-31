@@ -41363,6 +41363,49 @@
       "srt_status": "pending"
     },
     {
+      "video_id": "AoC3xPw9evw",
+      "title": "Muslim Community Center Of Tucson",
+      "channel_id": "UCt-XeQTVRSETC9DceeC6nMw",
+      "channel_name": "Muslim Comminity Center of Tucson",
+      "upload_date": "20261231",
+      "published_at": "2026-12-31T14:48:48Z",
+      "actual_at": "2026-12-31T13:43:52Z",
+      "duration_seconds": 465,
+      "view_count": null,
+      "url": "https://www.youtube.com/watch?v=AoC3xPw9evw",
+      "playlist_id": "",
+      "playlist_title": "",
+      "has_transcript": true,
+      "has_clean_srt": true,
+      "has_clean_txt": true,
+      "time_of_day": "Fajr",
+      "day_of_week": "Thursday",
+      "time_slot": "Thursday-Fajr",
+      "post_time": "2026-12-31T06:43:52",
+      "post_date": "2026-12-31",
+      "month": "December",
+      "month_num": 12,
+      "year": 2026,
+      "month_year": "December 2026",
+      "content_type": "Hadith",
+      "hadith_book": "Sahih Bukhari",
+      "hadith_chapter": "Book of Prayer (Salah)",
+      "topic_tags": [
+        "salah",
+        "prayer obligations",
+        "takbeer",
+        "dhikr",
+        "hadith",
+        "abu hurairah",
+        "fiqh",
+        "transitions in prayer"
+      ],
+      "suggested_title": "The Obligations of Salah: Transition Takbeers and Proper Dhikr Positions",
+      "catchy_title": "When Do You Say Rabbana Lakal Hamd?",
+      "summary": "Sh. Ali Mashhour continues his detailed explanation of the obligations of Salah (Islamic prayer), focusing specifically on the transition takbeers and the remembrances (dhikr) said during different positions of prayer. He explains the eight obligations of Salah, with particular emphasis on when to say \"Allahu Akbar\" during transitions between positions (standing, bowing, prostration) and the proper timing of \"Sami Allahu liman hamidah\" and \"Rabbana lakal hamd.\" Sh. Ali Mashhour uses the hadith of Abu Hurairah from both Sahih Bukhari and Sahih Muslim to clarify common misconceptions, particularly regarding when followers should say \"Rabbana lakal hamd\" (only when fully standing, not during the transition from bowing). He emphasizes that there is no silence in prayer except when listening to the Imam's Quranic recitation, and that each movement and position has a specific remembrance.",
+      "srt_status": "pending"
+    },
+    {
       "video_id": "-JCfAqCl2iw",
       "title": "Intro to Provisions for the Hereafter: What Will You Take With You When You Die?",
       "channel_id": "UCXQm5nWl_fhxQwgHnRsPZPg",
@@ -52050,5 +52093,5 @@
       "srt_status": "pending"
     }
   ],
-  "updated_at": "2026-12-31T13:29:14.173792+00:00"
+  "updated_at": "2026-12-31T21:34:55.990101+00:00"
 }
